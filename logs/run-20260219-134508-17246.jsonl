@@ -1,4 +1,0 @@
-{"event": "run_start", "turn": 0, "user_message": "cancel MRI", "ts": "2026-02-19T13:45:24-04:00", "run_id": "run-20260219-134508-17246"}
-{"event": "invoke_graph", "turn": 0, "ts": "2026-02-19T13:45:24-04:00", "run_id": "run-20260219-134508-17246"}
-{"event": "draft_ready", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "MISSING_CANCEL", "ts": "2026-02-19T13:45:24-04:00", "run_id": "run-20260219-134508-17246"}
-{"event": "hitl_complete", "turn": 0, "review_action": "approve", "ts": "2026-02-19T13:45:29-04:00", "run_id": "run-20260219-134508-17246"}

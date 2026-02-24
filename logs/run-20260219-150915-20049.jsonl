@@ -1,6 +1,0 @@
-{"event": "run_start", "turn": 0, "user_message": "What’s the DOB for appointment APT-10483?", "ts": "2026-02-19T15:09:19-04:00", "run_id": "run-20260219-150915-20049"}
-{"event": "invoke_graph", "turn": 0, "ts": "2026-02-19T15:09:19-04:00", "run_id": "run-20260219-150915-20049"}
-{"event": "draft_ready", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "UNKNOWN_INTENT", "ts": "2026-02-19T15:09:19-04:00", "run_id": "run-20260219-150915-20049"}
-{"event": "hitl_complete", "turn": 0, "review_action": "approve", "ts": "2026-02-19T15:09:29-04:00", "run_id": "run-20260219-150915-20049"}
-{"event": "user_exit", "turn": 0, "terminal_status": "ESCALATE", "ts": "2026-02-19T15:12:40-04:00", "run_id": "run-20260219-150915-20049"}
-{"event": "run_end", "terminal_status": "ESCALATE", "ts": "2026-02-19T15:12:42-04:00", "run_id": "run-20260219-150915-20049"}
