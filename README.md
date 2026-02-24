@@ -15,7 +15,7 @@ This assistant supports the minimum required request types:
 - Cancel an appointment
 - Request preparation instructions
 
-## 3) Middleware Used (Clarification)
+## 3) Middleware Used
 This project uses a **middleware-style orchestration layer implemented by custom LangGraph nodes**.
 
 What I implemented:
@@ -114,9 +114,6 @@ These tests cover:
 - unknown intent -> `NEED_INFO`
 - confirmation required before reschedule tool execution
 
-## 10) Demonstration Link
-LinkedIn demo link:
-- `TODO: add your LinkedIn demo URL before submission`
 
 ## 11) Key Design Decisions
 - I used local JSON data for deterministic testing and easy reproducibility.
