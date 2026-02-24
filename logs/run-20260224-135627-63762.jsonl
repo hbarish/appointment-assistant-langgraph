@@ -1,0 +1,7 @@
+{"event": "run_start", "turn": 0, "user_message": "hello", "ts": "2026-02-24T13:56:27-04:00", "run_id": "run-20260224-135627-63762"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-24T13:56:27-04:00", "run_id": "run-20260224-135627-63762"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "UNKNOWN_INTENT", "ts": "2026-02-24T13:56:28-04:00", "run_id": "run-20260224-135627-63762"}
+{"event": "auto_send", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "UNKNOWN_INTENT", "ts": "2026-02-24T13:56:28-04:00", "run_id": "run-20260224-135627-63762"}
+{"event": "user_exit", "turn": 0, "terminal_status": "ESCALATE", "ts": "2026-02-24T13:56:28-04:00", "run_id": "run-20260224-135627-63762"}
+{"event": "auto_send", "turn": 0, "terminal_status": "ESCALATE", "route_label": "USER_EXIT_ESCALATION", "ts": "2026-02-24T13:56:28-04:00", "run_id": "run-20260224-135627-63762"}
+{"event": "run_end", "terminal_status": "ESCALATE", "ts": "2026-02-24T13:56:28-04:00", "run_id": "run-20260224-135627-63762"}

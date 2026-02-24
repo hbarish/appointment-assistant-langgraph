@@ -1,0 +1,23 @@
+[project]
+name = "appointment-assistant-langgraph"
+version = "0.1.0"
+description = "LangGraph appointment-assistance CLI with safety gates, HITL, and trace logging"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "langgraph>=0.2.0",
+  "langchain>=0.2.0",
+  "langchain-openai>=0.1.0",
+  "langsmith>=0.1.0",
+  "python-dotenv>=1.0.1",
+  "streamlit>=1.33",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

@@ -1,0 +1,9 @@
+{"event": "run_start", "turn": 0, "user_message": "reschule MRI", "ts": "2026-02-19T13:41:26-04:00", "run_id": "run-20260219-134109-16126"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-19T13:41:26-04:00", "run_id": "run-20260219-134109-16126"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "UNKNOWN_INTENT", "ts": "2026-02-19T13:41:26-04:00", "run_id": "run-20260219-134109-16126"}
+{"event": "hitl_complete", "turn": 0, "review_action": "approve", "ts": "2026-02-19T13:41:43-04:00", "run_id": "run-20260219-134109-16126"}
+{"event": "user_followup", "turn": 1, "user_message": "reschedule", "ts": "2026-02-19T13:41:49-04:00", "run_id": "run-20260219-134109-16126"}
+{"event": "invoke_graph", "turn": 1, "ts": "2026-02-19T13:41:49-04:00", "run_id": "run-20260219-134109-16126"}
+{"event": "draft_ready", "turn": 1, "terminal_status": "NEED_INFO", "route_label": "MISSING_RESCHEDULE", "ts": "2026-02-19T13:41:49-04:00", "run_id": "run-20260219-134109-16126"}
+{"event": "hitl_complete", "turn": 1, "review_action": "approve", "ts": "2026-02-19T13:41:55-04:00", "run_id": "run-20260219-134109-16126"}
+{"event": "user_exit", "turn": 1, "terminal_status": "ESCALATE", "ts": "2026-02-19T13:41:56-04:00", "run_id": "run-20260219-134109-16126"}

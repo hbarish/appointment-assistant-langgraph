@@ -1,0 +1,3 @@
+{"event": "run_start", "turn": 0, "user_message": "Reschedule appointment APT-10483 DOB 2001-**-** to 2026-**-** at 10:00", "ts": "2026-02-19T13:29:30-04:00", "run_id": "run-20260219-132925-14810"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-19T13:29:30-04:00", "run_id": "run-20260219-132925-14810"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "ESCALATE", "route_label": "TOOL_FAILED_ESCALATE", "ts": "2026-02-19T13:29:30-04:00", "run_id": "run-20260219-132925-14810"}

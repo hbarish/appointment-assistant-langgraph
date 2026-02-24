@@ -1,0 +1,32 @@
+[
+  {
+    "appointment_id": "APT-10483",
+    "full_name": "Hailey Barish",
+    "dob": "2001-05-12",
+    "datetime": "2026-03-10T14:00",
+    "modality": "MRI",
+    "body_part": "knee",
+    "location": "Halifax Imaging Centre",
+    "status": "CANCELLED"
+  },
+  {
+    "appointment_id": "APT-10422",
+    "full_name": "Sarah Smith",
+    "dob": "1994-03-05",
+    "datetime": "2026-05-10T14:00",
+    "modality": "CT",
+    "body_part": "",
+    "location": "Halifax Imaging Centre",
+    "status": "CANCELLED"
+  },
+  {
+    "appointment_id": "APT-22019",
+    "full_name": "Sam Chen",
+    "dob": "1995-09-21",
+    "datetime": "2026-03-11T09:30",
+    "modality": "MRI",
+    "body_part": "brain",
+    "location": "Dartmouth Imaging Clinic",
+    "status": "SCHEDULED"
+  }
+]

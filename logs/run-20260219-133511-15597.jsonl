@@ -1,0 +1,5 @@
+{"event": "run_start", "turn": 0, "user_message": "How do I prepare for an MRI of my knee?", "ts": "2026-02-19T13:35:20-04:00", "run_id": "run-20260219-133511-15597"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-19T13:35:20-04:00", "run_id": "run-20260219-133511-15597"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "READY", "route_label": "PREP_SUCCESS", "ts": "2026-02-19T13:35:20-04:00", "run_id": "run-20260219-133511-15597"}
+{"event": "hitl_complete", "turn": 0, "review_action": "approve", "ts": "2026-02-19T13:35:37-04:00", "run_id": "run-20260219-133511-15597"}
+{"event": "run_end", "terminal_status": "READY", "ts": "2026-02-19T13:35:37-04:00", "run_id": "run-20260219-133511-15597"}

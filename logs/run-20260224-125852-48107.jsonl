@@ -1,0 +1,15 @@
+{"event": "run_start", "turn": 0, "user_message": "reschedule", "ts": "2026-02-24T12:58:55-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-24T12:58:55-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-24T12:58:55-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "auto_send", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-24T12:58:55-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "user_followup", "turn": 1, "user_message": "APT-10422 1994-**-**", "ts": "2026-02-24T12:58:59-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "invoke_graph", "turn": 1, "ts": "2026-02-24T12:58:59-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "draft_ready", "turn": 1, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-24T12:58:59-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "auto_send", "turn": 1, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-24T12:58:59-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "user_followup", "turn": 2, "user_message": "APT-10422 1994-**-**", "ts": "2026-02-24T12:59:03-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "invoke_graph", "turn": 2, "ts": "2026-02-24T12:59:03-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "draft_ready", "turn": 2, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-24T12:59:03-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "auto_send", "turn": 2, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-24T12:59:03-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "max_turns_reached", "turn": 3, "terminal_status": "ESCALATE", "ts": "2026-02-24T12:59:03-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "auto_send", "turn": 3, "terminal_status": "ESCALATE", "route_label": "MAX_TURNS_ESCALATION", "ts": "2026-02-24T12:59:03-04:00", "run_id": "run-20260224-125852-48107"}
+{"event": "run_end", "terminal_status": "ESCALATE", "ts": "2026-02-24T12:59:03-04:00", "run_id": "run-20260224-125852-48107"}

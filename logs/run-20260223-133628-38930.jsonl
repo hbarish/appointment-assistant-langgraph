@@ -1,0 +1,13 @@
+{"event": "run_start", "turn": 0, "user_message": "reschedule", "ts": "2026-02-23T13:36:37-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-23T13:36:37-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-23T13:36:37-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "auto_send", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-23T13:36:37-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "user_followup", "turn": 1, "user_message": "APT-10483 2001-**-**", "ts": "2026-02-23T13:36:39-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "invoke_graph", "turn": 1, "ts": "2026-02-23T13:36:39-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "draft_ready", "turn": 1, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_SLOT", "ts": "2026-02-23T13:36:39-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "auto_send", "turn": 1, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_SLOT", "ts": "2026-02-23T13:36:39-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "user_followup", "turn": 2, "user_message": "2026-**-** 12:30", "ts": "2026-02-23T13:36:47-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "invoke_graph", "turn": 2, "ts": "2026-02-23T13:36:47-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "draft_ready", "turn": 2, "terminal_status": "ESCALATE", "route_label": "TOOL_FAILED_ESCALATE", "ts": "2026-02-23T13:36:47-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "auto_send", "turn": 2, "terminal_status": "ESCALATE", "route_label": "TOOL_FAILED_ESCALATE", "ts": "2026-02-23T13:36:47-04:00", "run_id": "run-20260223-133628-38930"}
+{"event": "run_end", "terminal_status": "ESCALATE", "ts": "2026-02-23T13:36:47-04:00", "run_id": "run-20260223-133628-38930"}

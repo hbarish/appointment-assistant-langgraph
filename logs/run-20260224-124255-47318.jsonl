@@ -1,0 +1,4 @@
+{"event": "run_start", "turn": 0, "user_message": "reschedule", "ts": "2026-02-24T12:42:57-04:00", "run_id": "run-20260224-124255-47318"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-24T12:42:57-04:00", "run_id": "run-20260224-124255-47318"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-24T12:42:57-04:00", "run_id": "run-20260224-124255-47318"}
+{"event": "auto_send", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-24T12:42:57-04:00", "run_id": "run-20260224-124255-47318"}

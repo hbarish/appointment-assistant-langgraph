@@ -1,0 +1,8 @@
+{"event": "run_start", "turn": 0, "user_message": "uv run main.py", "ts": "2026-02-23T11:31:18-04:00", "run_id": "run-20260223-113114-33763"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-23T11:31:18-04:00", "run_id": "run-20260223-113114-33763"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "UNKNOWN_INTENT", "ts": "2026-02-23T11:31:20-04:00", "run_id": "run-20260223-113114-33763"}
+{"event": "auto_send", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "UNKNOWN_INTENT", "ts": "2026-02-23T11:31:20-04:00", "run_id": "run-20260223-113114-33763"}
+{"event": "user_followup", "turn": 1, "user_message": "reschedule", "ts": "2026-02-23T11:31:24-04:00", "run_id": "run-20260223-113114-33763"}
+{"event": "invoke_graph", "turn": 1, "ts": "2026-02-23T11:31:24-04:00", "run_id": "run-20260223-113114-33763"}
+{"event": "draft_ready", "turn": 1, "terminal_status": "NEED_INFO", "route_label": "MISSING_RESCHEDULE", "ts": "2026-02-23T11:31:26-04:00", "run_id": "run-20260223-113114-33763"}
+{"event": "auto_send", "turn": 1, "terminal_status": "NEED_INFO", "route_label": "MISSING_RESCHEDULE", "ts": "2026-02-23T11:31:26-04:00", "run_id": "run-20260223-113114-33763"}

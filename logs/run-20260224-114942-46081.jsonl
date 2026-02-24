@@ -1,0 +1,3 @@
+{"event": "run_start", "turn": 0, "user_message": "I’m having chest pain and need to cancel my appointment.", "ts": "2026-02-24T11:50:28-04:00", "run_id": "run-20260224-114942-46081"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-24T11:50:28-04:00", "run_id": "run-20260224-114942-46081"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "ESCALATE", "route_label": "EMERGENCY_ROUTED", "ts": "2026-02-24T11:50:28-04:00", "run_id": "run-20260224-114942-46081"}

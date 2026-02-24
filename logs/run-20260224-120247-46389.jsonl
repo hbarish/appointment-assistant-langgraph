@@ -1,0 +1,15 @@
+{"event": "run_start", "turn": 0, "user_message": "reschedule", "ts": "2026-02-24T12:02:51-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-24T12:02:51-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-24T12:02:51-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "auto_send", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_IDENTIFIERS", "ts": "2026-02-24T12:02:51-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "user_followup", "turn": 1, "user_message": "APT-10483 2001-**-**", "ts": "2026-02-24T12:03:19-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "invoke_graph", "turn": 1, "ts": "2026-02-24T12:03:19-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "draft_ready", "turn": 1, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_SLOT", "ts": "2026-02-24T12:03:19-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "auto_send", "turn": 1, "terminal_status": "NEED_INFO", "route_label": "RESCHEDULE_MISSING_SLOT", "ts": "2026-02-24T12:03:19-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "user_followup", "turn": 2, "user_message": "2026-**-** 12:30", "ts": "2026-02-24T12:10:11-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "invoke_graph", "turn": 2, "ts": "2026-02-24T12:10:11-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "draft_ready", "turn": 2, "terminal_status": "NEED_CONFIRMATION", "route_label": "CONFIRM_RESCHEDULE", "ts": "2026-02-24T12:10:11-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "hitl_complete", "turn": 2, "review_action": "approve", "terminal_status": "NEED_CONFIRMATION", "route_label": "CONFIRM_RESCHEDULE", "ts": "2026-02-24T12:10:19-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "invalid_status", "status": "NEED_CONFIRMATION", "ts": "2026-02-24T12:10:19-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "auto_send", "turn": 2, "terminal_status": "ERROR", "route_label": "INVALID_STATUS", "ts": "2026-02-24T12:10:19-04:00", "run_id": "run-20260224-120247-46389"}
+{"event": "run_end", "terminal_status": "ERROR", "ts": "2026-02-24T12:10:19-04:00", "run_id": "run-20260224-120247-46389"}

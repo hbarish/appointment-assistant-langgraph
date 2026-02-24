@@ -1,0 +1,9 @@
+{"event": "run_start", "turn": 0, "user_message": "preperation", "ts": "2026-02-24T15:39:51-04:00", "run_id": "run-20260224-153945-97366"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-24T15:39:51-04:00", "run_id": "run-20260224-153945-97366"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "PREP_MISSING_MODALITY", "ts": "2026-02-24T15:39:51-04:00", "run_id": "run-20260224-153945-97366"}
+{"event": "auto_send", "turn": 0, "terminal_status": "NEED_INFO", "route_label": "PREP_MISSING_MODALITY", "ts": "2026-02-24T15:39:51-04:00", "run_id": "run-20260224-153945-97366"}
+{"event": "user_followup", "turn": 1, "user_message": "CT", "ts": "2026-02-24T15:39:56-04:00", "run_id": "run-20260224-153945-97366"}
+{"event": "invoke_graph", "turn": 1, "ts": "2026-02-24T15:39:56-04:00", "run_id": "run-20260224-153945-97366"}
+{"event": "draft_ready", "turn": 1, "terminal_status": "READY", "route_label": "PREP_SUCCESS", "ts": "2026-02-24T15:39:56-04:00", "run_id": "run-20260224-153945-97366"}
+{"event": "auto_send", "turn": 1, "terminal_status": "READY", "route_label": "PREP_SUCCESS", "ts": "2026-02-24T15:39:56-04:00", "run_id": "run-20260224-153945-97366"}
+{"event": "run_end", "terminal_status": "READY", "ts": "2026-02-24T15:39:56-04:00", "run_id": "run-20260224-153945-97366"}

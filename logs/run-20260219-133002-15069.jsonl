@@ -1,0 +1,5 @@
+{"event": "run_start", "turn": 0, "user_message": "Cancel appointment APT-99999 DOB 2001-**-**", "ts": "2026-02-19T13:30:09-04:00", "run_id": "run-20260219-133002-15069"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-19T13:30:09-04:00", "run_id": "run-20260219-133002-15069"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "ESCALATE", "route_label": "TOOL_FAILED_ESCALATE", "ts": "2026-02-19T13:30:09-04:00", "run_id": "run-20260219-133002-15069"}
+{"event": "hitl_complete", "turn": 0, "review_action": "approve", "ts": "2026-02-19T13:30:57-04:00", "run_id": "run-20260219-133002-15069"}
+{"event": "run_end", "terminal_status": "ESCALATE", "ts": "2026-02-19T13:30:57-04:00", "run_id": "run-20260219-133002-15069"}

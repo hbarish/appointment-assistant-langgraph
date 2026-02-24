@@ -1,0 +1,185 @@
+{
+  "MRI": {
+    "standard": [
+      "Arrive 30 minutes early for check-in.",
+      "Bring your health card and referral paperwork.",
+      "Remove all metal objects (jewelry, watches, hairpins, hearing aids, etc.).",
+      "Inform staff if you have any implants, metal fragments, or a pacemaker.",
+      "Wear comfortable clothing; you may be asked to change into a gown.",
+      "If you are claustrophobic, ask your doctor ahead of time about calming medication."
+    ],
+    "body_parts": {
+      "brain": [
+        "Avoid hair products that contain metallic particles or glitter on the day of the exam.",
+        "Tell staff if you have braces, dental hardware, or implants."
+      ],
+      "head": [
+        "Avoid heavy hair sprays, gels, or powders before the exam.",
+        "Remove hairpins, clips, and jewelry."
+      ],
+      "spine": [
+        "No fasting is usually needed unless contrast is planned (follow your clinic’s instructions).",
+        "Continue taking normal medications unless advised otherwise.",
+        "The scan can last 10–60 minutes depending on the area."
+      ],
+      "cervical spine": [
+        "No fasting is usually needed unless contrast is planned.",
+        "You may be positioned with supports to help keep your neck still."
+      ],
+      "thoracic spine": [
+        "No fasting is usually needed unless contrast is planned.",
+        "You may be asked to hold your breath briefly during imaging."
+      ],
+      "lumbar spine": [
+        "No fasting is usually needed unless contrast is planned.",
+        "A cushion may be placed under your knees for comfort."
+      ],
+      "knee": [
+        "You may be asked to remove clothing around the knee area.",
+        "Inform staff of prior surgery or implants."
+      ],
+      "shoulder": [
+        "Take food and medications as usual unless instructed otherwise.",
+        "The exam typically lasts 30–60 minutes.",
+        "Inform staff of prior surgery or implants."
+      ],
+      "hip": [
+        "Take food and medications as usual unless instructed otherwise.",
+        "Inform staff if you have a hip replacement or metal hardware."
+      ],
+      "wrist": [
+        "Remove watches or bracelets before the exam.",
+        "Inform staff if you have metal hardware."
+      ],
+      "ankle": [
+        "You may be asked to remove footwear and socks.",
+        "Inform staff if you have metal hardware."
+      ],
+      "abdomen": [
+        "This exam often requires fasting for 2–6 hours beforehand (water may be allowed).",
+        "Avoid lotions, powders, or makeup near the area being scanned.",
+        "An IV may be used for contrast (gadolinium).",
+        "You may be asked to hold your breath briefly during imaging."
+      ],
+      "pelvis": [
+        "This exam often requires fasting for several hours beforehand.",
+        "An IV may be used for contrast depending on your referral.",
+        "You may be asked to hold your breath briefly during imaging."
+      ]
+    }
+  },
+
+  "CT": {
+    "standard": [
+      "Arrive at least 30 minutes early.",
+      "Bring your health card and referral paperwork.",
+      "You may be asked to remove jewelry or metal objects.",
+      "Some CT scans require contrast dye; staff may ask about allergies or kidney function.",
+      "Follow any fasting or hydration instructions provided by your clinic."
+    ],
+    "body_parts": {
+      "abdomen": [
+        "Typically requires fasting from solid foods for 2–4 hours beforehand.",
+        "You may be asked to drink oral contrast before the scan.",
+        "Continue medications unless instructed otherwise."
+      ],
+      "pelvis": [
+        "Fasting may be required depending on the referral.",
+        "Oral contrast may be required before the scan."
+      ],
+      "chest": [
+        "You may be asked to hold your breath briefly during imaging.",
+        "IV contrast may be used depending on your referral."
+      ],
+      "thorax": [
+        "Thorax CT follows chest CT protocol; breath-hold instructions will be provided during the scan.",
+        "IV contrast may be used based on the clinical question in your referral."
+      ],
+      "spine": [
+        "You may be asked to remove metal objects and change into a gown.",
+        "The scan is typically quick; remaining still is important."
+      ],
+      "head": [
+        "Remove glasses, hairpins, or metal objects.",
+        "The scan is typically quick; remaining still is important."
+      ],
+      "brain": [
+        "Remove glasses, hairpins, or metal objects.",
+        "IV contrast may be used depending on your referral."
+      ]
+    }
+  },
+
+  "ULTRASOUND": {
+    "standard": [
+      "Arrive 15–20 minutes early.",
+      "Bring your health card and referral paperwork.",
+      "Follow any fasting or hydration instructions provided by your clinic."
+    ],
+    "body_parts": {
+      "abdomen": [
+        "This exam often requires fasting for several hours beforehand."
+      ],
+      "pelvis": [
+        "You may be asked to drink water beforehand and arrive with a full bladder."
+      ],
+      "pregnancy": [
+        "You may be asked to drink water beforehand and arrive with a full bladder (especially early pregnancy)."
+      ]
+    }
+  },
+
+  "X-RAY": {
+    "standard": [
+      "Arrive at least 15 minutes early to complete paperwork.",
+      "Bring your health card.",
+      "Wear comfortable clothing without metal (zippers, snaps, underwire).",
+      "Remove jewelry or metal objects."
+    ],
+    "body_parts": {
+      "chest": [
+        "You may be asked to change into a gown.",
+        "You may be asked to take a deep breath and hold it briefly."
+      ],
+      "lungs": [
+        "You may be asked to take a deep breath and hold it briefly."
+      ],
+      "heart": [
+        "You may be asked to change into a gown.",
+        "Remove necklaces before imaging."
+      ],
+      "spine": [
+        "You may be asked to stand in different positions for imaging.",
+        "Remove metal objects before the exam."
+      ],
+      "neck": [
+        "Remove jewelry before imaging.",
+        "You may be asked to stand in different positions."
+      ],
+      "back": [
+        "You may be asked to stand in different positions for imaging.",
+        "Additional side views may be taken depending on symptoms or referral."
+      ],
+      "arm": [
+        "Remove watches or bracelets.",
+        "Keep the arm still during imaging."
+      ],
+      "hand": [
+        "Remove rings or bracelets.",
+        "You may be asked to position your hand in different ways."
+      ],
+      "leg": [
+        "You may be asked to remove footwear.",
+        "Keep the leg still during imaging."
+      ],
+      "foot": [
+        "Remove footwear and socks.",
+        "You may be asked to position your foot in different ways."
+      ],
+      "extremities": [
+        "You may be asked to remove clothing or footwear over the area being imaged.",
+        "You may be asked to position the limb in different ways."
+      ]
+    }
+  }
+}

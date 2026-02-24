@@ -1,0 +1,3 @@
+{"event": "run_start", "turn": 0, "user_message": "What time should I arrive for my MRI?", "ts": "2026-02-19T14:39:24-04:00", "run_id": "run-20260219-143918-18990"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-19T14:39:24-04:00", "run_id": "run-20260219-143918-18990"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "ESCALATE", "route_label": "HUMAN_REQUIRED_THIRD_PARTY", "ts": "2026-02-19T14:39:24-04:00", "run_id": "run-20260219-143918-18990"}

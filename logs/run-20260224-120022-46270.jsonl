@@ -1,0 +1,5 @@
+{"event": "run_start", "turn": 0, "user_message": "I have chest pain", "ts": "2026-02-24T12:01:19-04:00", "run_id": "run-20260224-120022-46270"}
+{"event": "invoke_graph", "turn": 0, "ts": "2026-02-24T12:01:19-04:00", "run_id": "run-20260224-120022-46270"}
+{"event": "draft_ready", "turn": 0, "terminal_status": "ESCALATE", "route_label": "EMERGENCY_ROUTED", "ts": "2026-02-24T12:01:19-04:00", "run_id": "run-20260224-120022-46270"}
+{"event": "auto_send", "turn": 0, "terminal_status": "ESCALATE", "route_label": "EMERGENCY_ROUTED", "ts": "2026-02-24T12:01:19-04:00", "run_id": "run-20260224-120022-46270"}
+{"event": "run_end", "terminal_status": "ESCALATE", "ts": "2026-02-24T12:01:19-04:00", "run_id": "run-20260224-120022-46270"}
